@@ -1,0 +1,5 @@
+{
+  "name": "Voice Message Converter",
+  "description": "Convert spoken messages into professional text, summaries, or translations using AI.",
+  "requestFramePermissions": ["microphone"]
+}
